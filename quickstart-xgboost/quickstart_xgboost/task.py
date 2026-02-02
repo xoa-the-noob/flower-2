@@ -4,7 +4,7 @@ import xgboost as xgb
 import numpy as np
 
 def load_data(partition_id: int):
-    files = ["client2.csv", "client3.csv"]
+    files = ["client5.csv", "client6.csv"]
     df = pd.read_csv(files[partition_id])
 
     # Shuffle ONCE per client (important)
